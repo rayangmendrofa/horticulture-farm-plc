@@ -6,11 +6,11 @@ This plan covers the story, the villagers, the seed trade, new items and cosmeti
 
 ## The story
 
-**You.** You grew up in Jakarta and work as a junior engineer for a building-automation company. Your grandfather has died. He has left you his farm in Lotu, on the north coast of Nias, and you come to sign the papers and sell it.
+**You.** You grew up in Jakarta and work as a junior engineer for a building-automation company. Your grandfather has died. He has left you his farm in Molaö, on the north coast of Hulayo, and you come to sign the papers and sell it.
 
-**Grandpa and Grandma.** They were Ama Alidar Mendrofa and Ina Aminah Mendrofa, a Muslim family; their nikah is in the book of Masjid Lahewa.
-- Grandpa was Lotu's tinkerer. In his last years he bought a second-hand PLC in Gunungsitoli and, with young Mbak Yuni's help, wired up GH-1. That is why a little bamboo farm has a real control program.
-- Grandma now lives with your aunt in Gunungsitoli. She writes you letters (the postman brings them) and comes to Lotu for the festivals.
+**Grandpa and Grandma.** They were Ama Alidar Mendrofa and Ina Aminah Mendrofa, a Muslim family; their nikah is in the book of Masjid Talewu.
+- Grandpa was Molaö's tinkerer. In his last years he bought a second-hand PLC in Gawalo and, with young Mbak Yuni's help, wired up GH-1. That is why a little bamboo farm has a real control program.
+- Grandma now lives with your aunt in Gawalo. She writes you letters (the postman brings them) and comes to Molaö for the festivals.
 
 **Grandpa's notebook.** In the farmhouse you find his notebook. Its last page reads:
 
@@ -25,10 +25,10 @@ You decide not to sell. Instead you will finish what he started: make the farm f
 | 1 Arrival | "Start small" | First harvest, first repair | Grandpa's letter; the elder welcomes you |
 | 2 The water | "Let the sun decide" | Light-sum watering, all four beds in GH-1 | Yuni tells how she and Grandpa wired the PLC |
 | 3 The land | "Grow in every direction" | Buy the coop and pond plots | Pak Budi, a resort developer, offers to buy the farm |
-| 4 The village | "Friends are the best fertiliser" | 5 hearts with three villagers | Grandma's first visit, at the harvest festival |
+| 4 The village | "Friends are the best fertiliser" | 5 hearts with three villagers | Grandma's first visit, at Hari Sowaya |
 | 5 The machines | "Hands for the heavy work" | Harvest robot and cooling in two greenhouses | A storm night: does the automation hold? |
 | 6 The people | "Good people to keep it" | Hire a farm manager, a technician and a ranch hand | Each hire is the end of that villager's own story |
-| 7 The road | "Go home, come back often" | Buy the car; every greenhouse automated | The drive to Binaka airport; epilogue |
+| 7 The road | "Go home, come back often" | Buy the car; every greenhouse automated | The drive to Toyawa airport; epilogue |
 
 **The ending.** You choose when to leave, after chapter 7. There is a short scene, a final letter, and the farm keeps running.
 - **Afterwards:** you stay on as the owner who visits. The staff keep producing, you collect weekly income, and everything stays playable.
@@ -43,28 +43,28 @@ Every villager gets a backstory told over three quest steps. The steps open at 2
 | Bu Sari, rice farmer | Widowed; her late husband's heirloom red rice is nearly lost | Save the last seed sack, fix the paddy ditch, replant the field. **Unlocks red rice seed** |
 | Pak Darto, beekeeper | Came back from a Malaysian plantation job; his bees are dying | Find what's killing the hives, plant wildflowers, a honey harvest. **Unlocks melon and watermelon seed** |
 | Mbak Yuni, electrician | Studied in Medan, came home to care for her mother; Grandpa was her first client | Rewire the old pump, find Grandpa's spare PLC, teach the school kids. **Becomes your technician** |
-| Ama Faogöli, the elder | Keeper of the stone-jumping tower and the village's stories | Grandpa's story, the hombo batu day, the elder's blessing. **Unlocks a heritage cosmetic set** |
+| Ama Faogöli, the elder | The Sotali: keeper of the village cord, the Löwatö and the village's stories | Grandpa's story, the Ulayang feast, the farm's knot. **Unlocks a heritage cosmetic set** |
 | Ama and Ina Yasokhi | Old couple; their son moved to Batam and doesn't call | A letter to the son, the grandkids' school play, the son's visit |
 | Ama Dodo, fisherman | His son Little Dodo wants to captain a boat | Fix the boat engine, a sea trip, the first catch. **Leads to the empang** |
 | The Zebua family, ranchers | Ita wants to study to be a vet | Nurse a sick calf, the vet exam, the scholarship. **Ita becomes your ranch hand** |
-| Koh Hendra, merchant | Third-generation trader from Gunungsitoli | A lost seed shipment, a price war, a partnership. **Opens the rare-seed counter** |
+| Koh Hendra, merchant | Third-generation trader from Gawalo | A lost seed shipment, a price war, a partnership. **Opens the rare-seed counter** |
 | Ina Mawar, market stall | Knows every price and every rumour | Market gossip quests that hint where rare seeds are |
 | Pak Halawa, bus driver | Has driven the same route for 30 years; retiring soon | His last route, a farewell party. **Teaches you to ride, which unlocks the motorbike** |
 | Pak Jeremi (reworked) | See below | Comic quests, then a real friendship |
 
-**Pak Jeremi (reworked).** Jeremi Gulö is a retired radio DJ from Medan. He binge-watched *Clarkson's Farm* during the pandemic and decided to do it all himself.
-- He bought the hill farm and a tractor far too big for its lanes, which he calls "the Lambo" after the one on the show.
+**Pak Jeremi (reworked).** Jeremi Gulö is a retired radio DJ from Medan. He retired, bought a farm and decided to do it all himself.
+- He bought the hill farm and a tractor far too big for its lanes, which he calls Si Gajah ("the elephant"). She is secondhand, oversized, and adored.
 - He opened a farm shop that is "the best in the world", by his own announcement.
-- He quotes the show constantly.
-- His quests are his schemes going wrong: escaped sheep, a "dam" that floods the road, a restaurant the village council won't permit. They end with him admitting the farm taught him more than the show.
-- He is his own person: the show is his inspiration, and he is not the presenter.
+- He narrates his own life like a radio show.
+- His quests are his schemes going wrong: escaped sheep, a "dam" that floods the road, a restaurant the village council won't permit. They end with him admitting the farm taught him more than thirty years of radio.
+- He is theatrical and self-mocking, and he means every word.
 
 **New story-only villagers** (not farmers):
-- **Grandma, Nenek Aminah**: letters, festival visits and the final chapter. Lives in Gunungsitoli.
+- **Grandma, Nenek Aminah**: letters, festival visits and the final chapter. Lives in Gawalo.
 - **Pak Ndruru, postman**: brings Grandma's letters and parcels. He is the village's best gossip after Mawar.
-- **Pendeta Lase, pastor at Lotu church**: keeps the parish records and the choir, and blesses the harvest. No link to the grandparents' story.
+- **Pendeta Lase, pastor at Molaö church**: keeps the parish records and the choir, and blesses the harvest. No link to the grandparents' story.
 - **Pak Imam Zalukhu, at the harbour mosque**: the harbour's peacemaker, Ama Dodo's best friend, and keeper of the nikah book with the grandparents' marriage.
-- **Bu Guru Ernita, SD Lotu teacher**: wants a school garden and a "how machines think" class (your PLC).
+- **Bu Guru Ernita, SD Molaö teacher**: wants a school garden and a "how machines think" class (your PLC).
 - **dr. Rina, Puskesmas doctor**: newly posted from Medan and homesick; a friendship arc.
 - **Pak Budi Santoso, resort developer from the city**: the rival. He wants Grandpa's land for a beach resort.
 
@@ -73,12 +73,12 @@ Every villager gets a backstory told over three quest steps. The steps open at 2
 - **Packets:** seeds become packets bought at the market. Each bed you plant uses one packet, and existing saves get a starter stock.
 - **Prices:** prices move with the market. A crop in glut has cheap seed, and one in demand has dear seed.
 - **Rare seeds:** heirloom packets cost half as much again, unless you're Koh Hendra's partner (his seed counter keepsake). The travelling merchant sometimes sells three packets cheap. If you ever have no seed, nothing growing and no money, Bu Sari leaves kangkung packets at the gate.
-- **Unlocks:** new crops unlock in the crop tree by level and parent crop (lemongrass, torch ginger, papaya, banana, dragon fruit). Five heirlooms also need a keepsake: red rice (Bu Sari), coffee and cocoa (Koh Hendra), vanilla (Ina Mawar) and durian (Ama Faogoli). Each story step that opens one gives a few packets.
+- **Unlocks:** new crops unlock in the crop tree by level and parent crop (lemongrass, torch ginger, papaya, banana, dragon fruit). Five heirlooms also need a keepsake: red rice (Bu Sari), coffee and cocoa (Koh Hendra), vanilla (Ina Mawar) and durian (Ama Faogöli). Each story step that opens one gives a few packets.
 - **More crops:** about ten more, including local ones: red rice, coffee, cocoa, vanilla, dragon fruit, papaya, banana, durian, nilam (patchouli, already in the game), lemongrass and torch ginger.
 - **More items:** a sprinkler line (crops grow 25 % faster for 12 hours), seed coating (the next three beds start a quarter grown), and a drying rack tool (coffee, cocoa and vanilla sell for 50 % more). Fish feed moves to the empang in update 4.
 - **More cosmetics:**
-  - outfits: batik shirt and peci, raincoat and caping, and the Nias warrior costume (a gift at the end of Ama Faogoli's story, not sold). The speech-box portrait keeps the farmer outfit for these; only the walking sprite changes.
-  - two greenhouse paints (lagoon teal, papaya orange), a hombo batu stone and garden lights
+  - outfits: batik shirt and peci, raincoat and caping, and the Löwatö festival costume (a gift at the end of Ama Faogöli's story, not sold). The speech-box portrait keeps the farmer outfit for these; only the walking sprite changes.
+  - two greenhouse paints (lagoon teal, papaya orange), a promise stone (a little Löwatö for the yard) and garden lights
   - gate styles and more furniture: not built yet
 
 ## Machines and hired hands (update 3)
@@ -122,9 +122,9 @@ The game's arc: early and mid game is hands-on, late game is a farm that runs it
 ## Vehicles and the ending (update 5)
 
 - **Motorbike (about 25,000 coins, level 8, after Pak Halawa's chain):** you ride at three times walking speed, and the trip to the village or harbour is quick.
-- **Car (about 60,000 coins, level 10):** the most expensive thing in the game. It opens trips to Gunungsitoli (Grandma, the big market and the seed wholesaler) and is the car for the final drive.
-- **Chapter 7:** needs every area hands off (update 3) and the car. It doesn't turn by itself: a *Drive to Binaka airport* button in the Story window plays the ending film (the road east, Nenek at her gate, the plane lifting off), then letter l7 and the *Come back often* achievement. The farm runs on, and Pak Halawa reports the week's takings every seven days.
-- **As built:** the motorbike rides at 3x walking speed outdoors and is drawn under the farmer; the car and bike park by the homestead lane. Gunungsitoli is a window (Farm book or the east signpost): Nenek's house once a season (ginger tea, seed coating, XP), Pasar Gunungsitoli once a day (+25 % on the whole basket), and the wholesaler (packs of 10 seed at 30 % off, any time).
+- **Car (about 60,000 coins, level 10):** the most expensive thing in the game. It opens trips to Gawalo (Grandma, the big market and the seed wholesaler) and is the car for the final drive.
+- **Chapter 7:** needs every area hands off (update 3) and the car. It doesn't turn by itself: a *Drive to Toyawa airport* button in the Story window plays the ending film (the road east, Nenek at her gate, the plane lifting off), then letter l7 and the *Come back often* achievement. The farm runs on, and Pak Halawa reports the week's takings every seven days.
+- **As built:** the motorbike rides at 3x walking speed outdoors and is drawn under the farmer; the car and bike park by the homestead lane. Gawalo is a window (Farm book or the east signpost): Nenek's house once a season (ginger tea, seed coating, XP), Pasar Gawalo once a day (+25 % on the whole basket), and the wholesaler (packs of 10 seed at 30 % off, any time).
 
 ## How it is built
 
