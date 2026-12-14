@@ -78,6 +78,8 @@ A command button is enabled only when the PLC would accept it. Normal states are
 ![Trends from 05:30 to 13:00: humidity venting at dawn, vents fully open by 08:40, then closed for pad-and-fan cooling from 11:07; EC and pH holding their setpoints through each irrigation cycle](docs/img/hmi-trends.png)
 
 ## Farm with it in the browser
+> **The farm game now has its own repo: [rayangmendrofa/gh1-farm-game](https://github.com/rayangmendrofa/gh1-farm-game).** It was split from this one with its history and has the full game documentation: architecture, code tours, player guide, debugging and translation guides. The game code stays here too, so this project keeps working as before. [Play it live](https://gelastinta.com/projects/gh1-greenhouse/play/).
+
 Hulayo is an invented island inspired by Nias, North Sumatra. Its places, customs, festivals and legends are fictional. Everyday island words are Li Niha.
 
 `site/` is a static web page: an original pixel-art greenhouse where you plant crops (7 crops, 12 varieties, each with its own growth speed and needs), harvest them, change the weather, inject faults or take the troubleshooting challenge.
